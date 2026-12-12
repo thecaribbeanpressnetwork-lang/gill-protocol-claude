@@ -4,7 +4,7 @@ description: Activate GILL Protocol™ by Ricardo Antoine and Boss Consulting or
 disable-model-invocation: true
 argument-hint: "[protocol(s)] [task]"
 ---
-# GILL Protocol™ — Claude edition · v0.7.1
+# GILL Protocol™ — Claude edition · v0.7.2
 By Ricardo Antoine | Boss Consulting. Featuring EBR — Evidence-Bounded Retrodiction and NICE — Native Intelligence Cybernetic Emergence (proposed architecture, not validated scientific theory).
 
 ## Activation and registry

@@ -2,9 +2,7 @@
 
 By Ricardo Antoine | Boss Consulting
 
-![Causal Pathways in purple and gold](assets/causal-pathways.png)
-
-Version 0.7.1 packages the original 80 protocols and six graphical motifs.
+Version 0.7.2 packages the original 80 protocols. The six approved graphical motifs are preserved in the v0.7.1 source history, outside the current distribution.
 It preserves the nine-stage SIQQPEECR cycle, Gill Reasoning, EBR
 (Evidence-Bounded Retrodiction), and NICE
 (Native Intelligence Cybernetic Emergence, a proposed architecture).
@@ -31,7 +29,7 @@ arguments to the same skill:
 /gill-protocol:activate /EBR /RedTeam Compare the explanations supported by these notes.
 ```
 
-The plugin bundles Markdown instructions, local reference files and artwork. It has no runtime dependencies or API keys of its own. The [command deck](skills/activate/references/command-deck.md) lists the 80 registered protocols and what they do. The Causal Pathways icon is configured for the directory listing.
+The plugin bundles Markdown instructions and local reference files only. It has no runtime dependencies or API keys of its own. The [command deck](skills/activate/references/command-deck.md) lists the 80 registered protocols and what they do. The custom directory icon is deferred pending directory approval of graphical assets.
 ## Data handling and support
 
 GILL uses the conversation, files, or research sources that you authorize Claude to access. It may prepare files in a user-approved destination when you ask. It has no publisher-operated server, account database, or telemetry.
