@@ -1,0 +1,4 @@
+# Execution and verification
+For the selected command use its operation from protocols.json; select only relevant supporting references. Establish objective, constraints, scope and observable success. Use available tools rather than speculate; follow host authorization, source trust and safety. For research, record sources and freshness. For audit, report criteria, evidence, coverage and severity. For verification, inspect actual artifacts or results and distinguish saved, tested, deployed and approved. For learning or teaching, adapt to the learner and check understanding. For compression preserve critical decisions and provenance; for expansion distinguish new ideas from existing facts. Never imply unattended execution without supported scheduling and user authorization. Use resumable checkpoints only where actually supported; no fabricated counts or progress.
+
+For research-intensive tasks load research.md; apply claim-level verification and provider constraints.

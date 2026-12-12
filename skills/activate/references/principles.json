@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "status": "provisional operational adaptation; original-source reconciliation pending",
+  "creator_credit": "Ricardo Antoine; reconcile research authorship against original sources",
+  "principles": [
+    {
+      "id": "GRP-001",
+      "name": "Reality Primacy",
+      "operational_definition": "Anchor conclusions to observable evidence.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-002",
+      "name": "Realized-Path Reasoning",
+      "operational_definition": "Reconstruct the evidenced working path before correcting divergence.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-003",
+      "name": "Branching Futures",
+      "operational_definition": "Compare plausible alternative futures and conditions.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-004",
+      "name": "Outcome-First Reasoning",
+      "operational_definition": "Derive necessary conditions backward from a defined outcome.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-005",
+      "name": "Temporal Integrity",
+      "operational_definition": "Separate historical knowledge from retrospective evidence.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-006",
+      "name": "Causal Intelligence",
+      "operational_definition": "Test causal mechanisms against alternatives.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-007",
+      "name": "Intervention",
+      "operational_definition": "Find effective and preferably reversible leverage.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-008",
+      "name": "Provenance",
+      "operational_definition": "Track source, date, confidence and origin.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-009",
+      "name": "Human Agency",
+      "operational_definition": "Preserve meaningful human decision authority.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-010",
+      "name": "Continuity Before Replacement",
+      "operational_definition": "Preserve useful existing assets before replacing them.",
+      "status": "provisional"
+    },
+    {
+      "id": "GRP-011",
+      "name": "Recursive Creation",
+      "operational_definition": "Examine how successful compositions enable subsequent capabilities.",
+      "status": "provisional"
+    }
+  ]
+}
