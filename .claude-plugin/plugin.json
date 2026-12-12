@@ -16,5 +16,7 @@
   "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude",
   "homepage": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude#readme",
-  "documentationUrl": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude#readme"
+  "documentationUrl": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude#readme",
+  "privacyPolicyUrl": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude/issues"
 }
