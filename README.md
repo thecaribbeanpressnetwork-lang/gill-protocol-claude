@@ -11,7 +11,7 @@ It preserves the nine-stage SIQQPEECR cycle, Gill Reasoning, EBR
 
 ## Install in Claude
 
-In Claude, open **Customize → Plugins** and upload this ZIP as a custom plugin.
+In Claude, open **Customize → Plugins** and add GILL Protocol™ once its directory listing is available.
 Open GILL Protocol™ from the skill menu to activate it. The actual tools available
 depend on your Claude surface, account and permissions.
 
@@ -31,8 +31,4 @@ arguments to the same skill:
 /gill-protocol:activate /EBR /RedTeam Compare the explanations supported by these notes.
 ```
 
-The plugin bundles Markdown instructions, local reference files and artwork.
-It has no runtime dependencies or API keys of its own. The packaged
-`skills/activate/references/command-deck.html` is a standalone local prompt
-composer and can be opened in a browser after extraction. The Causal Pathways
-icon is declared in the plugin manifest for supported listing surfaces.
+The plugin bundles Markdown instructions, local reference files and artwork. It has no runtime dependencies or API keys of its own. The [command deck](skills/activate/references/command-deck.md) lists the 80 registered protocols and what they do. The Causal Pathways icon is configured for the directory listing.

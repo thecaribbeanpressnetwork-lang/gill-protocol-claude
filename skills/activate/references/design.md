@@ -8,7 +8,7 @@ GILL Protocol™. Featuring Gill Reasoning and EBR — Evidence-Bounded Retrodic
 Short listing subtitle: Search · Identify · Predict. Full methodology on activation and in the long description: Search · Identify · Quantify · Qualify · Predict · Enhance · Execute · Collect · Repeat. Use Causal Pathways assets for both plugin and skill icons. Host rendering and verified publisher identity are platform-controlled.
 
 ## Executive command deck
-The standalone command-deck.html provides a responsive 1.618:1 layout, searchable protocol cards, multi-select prompt composition, copy action and reversible purple reading mode. It is local-only and never executes or transmits prompts. Native host styling remains subject to host support.
+The bundled command-deck.md lists all registered protocols and how to invoke them in Claude. Native host styling remains subject to host support.
 
 ## Founder-approved restoration
 Use the original six motifs preserved under plugin assets, not the rejected planet, diamond or AI-face concepts. Causal Pathways remains the listing icon. Gill Signature: principles; NICE: orchestration; Golden Spiral: design; Executive Mark: founder; Intelligence Continuity: portable context. The original board is historical artwork, not a current count or wordmark. GILL ◈ is a text mnemonic only. Use the actual supported host surface; never claim custom imagery rendered without checking.

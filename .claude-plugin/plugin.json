@@ -1,6 +1,6 @@
 {
   "name": "gill-protocol",
-  "displayName": "GILL ProtocolT",
+  "displayName": "GILL Protocol™",
   "version": "0.7.1",
   "description": "Apply Gill Reasoning, Evidence-Bounded Retrodiction (EBR), and Native Intelligence Cybernetic Emergence (NICE) through 80 registered protocols.",
   "author": {
@@ -13,7 +13,7 @@
     "strategy",
     "continuity"
   ],
-  "icon": "./assets/causal-pathways.png",
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude",
   "homepage": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude#readme",
   "documentationUrl": "https://github.com/thecaribbeanpressnetwork-lang/gill-protocol-claude#readme"
